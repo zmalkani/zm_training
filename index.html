@@ -17,6 +17,58 @@ main{max-width:1232px;margin:0 auto;padding:max(40px,env(safe-area-inset-top)) 3
 @media(max-width:1200px){.recent-grid{grid-template-columns:1fr}.recent-metrics{max-width:none}}
 @media(max-width:650px){.recent-metrics{grid-template-columns:repeat(2,1fr)}.recent-metric:last-child{grid-column:span 2}.recent-notes a{grid-template-columns:1fr}.recent-notes a span{grid-row:auto}.advice-conditions{grid-template-columns:1fr;gap:2px}}
 
+
+/* Warm paper masthead and charcoal chart surfaces */
+:root {
+  --paper:#f1eee6; --coal:#232323; --signal:#ff920f;
+  --bg:#1b1b1b; --surface:var(--coal); --raised:#343432;
+  --ink:#f7f5ef; --muted:#bdbcb6; --border:#464644;
+  --accent:#ffad46; --aqua:#a5d8cb;
+  --typeface:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --label:ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+html {background:var(--paper)}
+body {background:transparent}
+header,.toolbar,.range-line {
+  color-scheme:light; --ink:var(--coal); --muted:#585751; --border:#c6c3ba;
+  --surface:transparent; --raised:#e4e0d7; --bg:#faf8f2; --accent:#ab4900;
+  color:var(--ink);
+}
+header {padding-block:12px 4px}
+h1 {font-size:clamp(32px,5.2vw,72px);font-weight:500;letter-spacing:-.065em;line-height:1.04}
+h1::after {content:"";display:inline-block;width:.12em;height:.12em;margin-left:.065em;background:var(--signal)}
+.sync,.eyebrow,th {font-family:var(--label);text-transform:uppercase;letter-spacing:.045em}
+.sync {color:var(--muted);flex-wrap:nowrap;line-height:1.55}
+.sync .dot {background:var(--signal);flex:none;border-radius:50%;width:8px;height:8px}
+.header-actions .button {border-color:#aaa79f;border-radius:30px;font-weight:500}
+.toolbar {border-color:#aaa79f}
+.toolbar .segmented,.weekly .segmented {
+  background:var(--coal);border:4px solid transparent;
+  background-image:linear-gradient(var(--coal),var(--coal)),radial-gradient(#686866 .7px,#161616 .9px);
+  background-origin:padding-box,border-box;background-clip:padding-box,border-box;
+  background-size:auto,3px 3px;box-shadow:0 3px 6px #0002;
+}
+.segmented button {color:#d0cfc9;font-weight:500;border-radius:3px}
+.segmented button:hover {background:#393937;color:white}
+.segmented button.active {background:var(--paper);color:#181818;border-color:var(--paper)}
+.segmented button:focus-visible {outline:2px solid var(--signal);outline-offset:0}
+.range-line {font-size:12px;color:var(--muted)}
+.panel,.review {border-color:#292927;border-radius:12px;padding:clamp(16px,2.5vw,36px)}
+h2 {font-size:clamp(23px,2.4vw,34px);font-weight:500;letter-spacing:-.045em;line-height:1.12}
+.panel-title {padding-bottom:18px;border-bottom:1px solid var(--border)}
+.weekly-value {font-size:clamp(39px,4.3vw,60px);letter-spacing:-.055em;font-weight:500}
+.weekly-value small {letter-spacing:-.025em}
+.week-readout {border-left:3px solid var(--signal)}
+tbody tr:hover {background:var(--raised)}
+@media(max-width:700px){
+  header {padding:0}
+  .heading {align-items:flex-start;flex-direction:column;gap:14px}
+  .toolbar .segmented {width:100%;flex-wrap:wrap}
+  .toolbar .segmented button {flex:1;padding-inline:4px;font-size:11px}
+  .range-line {flex-wrap:wrap;gap:6px}
+  .sync {font-size:10px;letter-spacing:.01em}
+}
+
 </style>
 </head><body>
 <main id="overview"><header><div class="heading"><div><h1>Training dashboard</h1></div><div class="header-actions"><button id="install" class="button">Add to iPhone</button><button id="update" class="button">Data updates</button></div></div><div class="sync"><span class="dot"></span><span id="imported">Loading Notion data…</span></div></header>
