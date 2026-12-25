@@ -83,11 +83,11 @@ tbody tr:hover {background:var(--raised)}
 <section id="sessions" class="panel"><div class="panel-title"><div><h2>Activity journal</h2><p>Tap a session for its note.</p></div><label class="search"><span class="sr">Search activity names and notes</span><input id="search" type="search" placeholder="Search sessions or notes…"></label></div><div id="journal"></div></section>
 <section id="data" class="panel methods"><h2>Data & methods</h2><div class="method-grid"><div><h3>Source & freshness</h3><p id="coverage"></p><p>Reload for the latest saved Notion sync.</p></div><div><h3>How the numbers work</h3><p>Hours use Notion’s <b>volume (h)</b>. Dates use Toronto time. Weekly changes compare complete Monday–Sunday weeks. Current and first weeks may be partial. Sessions under 1 min count unless filtered.</p></div><div><h3>Known gaps</h3><p id="quality"></p><p>No entry does not confirm rest. Older notes may be missing.</p></div></div><div class="data-actions"><button class="button" id="download">Export displayed sessions as CSV</button><a href="https://app.notion.com/p/3e1382a3881480a7b1c8fd71dbda2d5f" target="_blank" rel="noopener">Open Notion log ↗</a></div></section></main><dialog id="modal"><button id="close" class="close" aria-label="Close dialog">×</button><div id="modalContent"></div></dialog><script id="training-data" type="application/json">
 {
-  "importedAt": "2026-12-23T01:15:29.000Z",
-  "asOf": "2026-12-22",
+  "importedAt": "2026-12-25T01:13:18.000Z",
+  "asOf": "2026-12-24",
   "source": "https://app.notion.com/p/3e1382a3881480a7b1c8fd71dbda2d5f",
   "notesFrom": "2026-06-24",
-  "notesTo": "2026-12-21",
+  "notesTo": "2026-12-24",
   "rows": [
     {
       "url": "https://app.notion.com/3e1382a38814801dbedfd019c9c62388",
@@ -2179,66 +2179,84 @@ tbody tr:hover {background:var(--raised)}
       "km": null,
       "note": "",
       "notesChecked": true
+    },
+    {
+      "url": "https://app.notion.com/440382a3881480128d3cf8293174f9d4",
+      "Name": "70 + mobility",
+      "Type": "Bike",
+      "hours": 1.15,
+      "date": "2026-12-24",
+      "HR": 135,
+      "km": null,
+      "note": "",
+      "notesChecked": true
+    },
+    {
+      "url": "https://app.notion.com/440382a3881480b39764ec894331fb62",
+      "Name": "Lift and mobility",
+      "Type": "Lift",
+      "hours": 1.2,
+      "date": "2026-12-22",
+      "HR": null,
+      "km": null,
+      "note": "",
+      "notesChecked": true
     }
   ],
   "review": {
-    "from": "2026-12-09",
-    "to": "2026-12-22",
+    "from": "2026-12-11",
+    "to": "2026-12-24",
     "title": "14-day training log",
     "badge": "Hold",
-    "lead": "11.30 h across 10 sessions on 8 days; -12.1% vs prior 14 days.",
+    "lead": "12.35 h across 11 sessions on 9 days; -3.1% vs prior 14 days.",
     "cards": [
       {
         "label": "Latest 7 days",
-        "title": "6.80 h vs 4.50 h",
-        "text": "+51.1%; 6 sessions vs 4.",
+        "title": "7.65 h vs 4.70 h",
+        "text": "+62.8%; 7 sessions vs 4.",
         "url": ""
       },
       {
         "label": "Sport hours · 14 days",
-        "title": "Bike 5.05 h · Erg 2.80 h · Run 1.85 h · Lift 1.60 h",
-        "text": "Notes on 9/10 sessions vs 8/12 in the prior window.",
+        "title": "Bike 6.20 h · Lift 2.80 h · Run 1.85 h · Erg 1.50 h",
+        "text": "Notes on 8/11 sessions vs 8/12 in the prior window.",
         "url": ""
       },
       {
         "label": "Latest session",
-        "title": "Dec 21 · Bike · 1.20 h",
+        "title": "Dec 24 · Bike · 1.15 h",
         "text": "No note recorded.",
-        "url": "https://app.notion.com/43e382a3881480c09df0e0c114ff5fc0"
+        "url": "https://app.notion.com/440382a3881480128d3cf8293174f9d4"
       }
     ]
   },
   "advice": {
     "direction": "hold",
-    "basedThrough": "2026-12-22",
-    "generatedAt": "2026-12-23T01:15:29.000Z",
-    "headline": "Hold load; ease if back discomfort returns.",
-    "summary": "The Dec 20 lift felt taxing on the back. The latest session was 1.20 h of Bike on Dec 21. Current recovery is unknown.",
-    "nextSession": "Keep the next session easy and familiar if the warm-up feels normal. If discomfort returns or changes your movement, cut the session short or take a rest day.",
-    "increaseWhen": "After several easy sessions feel normal during and afterward, add a little easy time before increasing intensity.",
-    "easeWhen": "Reduce or skip the session if discomfort returns, changes your technique, or easy work feels unusually hard.",
+    "headline": "Hold load and keep the next session easy.",
+    "summary": "The Dec 20 lift note describes back discomfort. The Dec 22 lift and Dec 24 bike have no notes on how they felt, so current recovery is unclear.",
+    "nextSession": "If the warm-up feels normal, do a short, easy session at a familiar effort. Skip hard pieces or heavy lifting if the back feels off.",
+    "increaseWhen": "Add a little easy time once several sessions feel normal during training and the next morning.",
+    "easeWhen": "Shorten or stop if discomfort returns, changes technique, or easy work feels unusually hard.",
     "reasons": [
-      "Last 7 days: 6.80 h vs 4.50 h (+51.1%).",
-      "Last 14 days: 11.30 h (-12.1% vs prior 14 days).",
-      "The Dec 20 lift note reports that the back felt strained at times."
+      "Last 7 days: 7.65 h vs 4.70 h (+62.8%).",
+      "Last 14 days: 12.35 h (-3.1% vs prior 14 days).",
+      "The Dec 20 lift is the most recent session with a note about back comfort. The two new entries have no notes."
     ],
     "evidence": [
-      {
-        "label": "Argo triathlon",
-        "url": "https://app.notion.com/43b382a3881481948c5ae21131469ef8"
-      },
       {
         "label": "Dec 20 lift",
         "url": "https://app.notion.com/43c382a38814800897ccc2199768b22e"
       },
       {
-        "label": "Dec 21 Bike",
-        "url": "https://app.notion.com/43e382a3881480c09df0e0c114ff5fc0"
+        "label": "Dec 24 bike",
+        "url": "https://app.notion.com/440382a3881480128d3cf8293174f9d4"
       }
     ],
-    "reassess": "Check how the warm-up feels and how you feel the following day.",
-    "confidence": "Notes on 9/10 recent sessions; HR on 5/10. Logged hours do not measure intensity or recovery.",
-    "caution": "A date without a log entry does not confirm rest."
+    "reassess": "Check how the warm-up feels and how you feel the following morning.",
+    "basedThrough": "2026-12-24",
+    "generatedAt": "2026-12-25T01:13:18.000Z",
+    "confidence": "Notes on 8/11 recent sessions; HR on 6/11. Logged hours do not capture intensity or recovery.",
+    "caution": "A day without a log entry does not confirm rest."
   }
 }
 </script>
