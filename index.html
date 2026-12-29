@@ -83,11 +83,11 @@ tbody tr:hover {background:var(--raised)}
 <section id="sessions" class="panel"><div class="panel-title"><div><h2>Activity journal</h2><p>Tap a session for its note.</p></div><label class="search"><span class="sr">Search activity names and notes</span><input id="search" type="search" placeholder="Search sessions or notes…"></label></div><div id="journal"></div></section>
 <section id="data" class="panel methods"><h2>Data & methods</h2><div class="method-grid"><div><h3>Source & freshness</h3><p id="coverage"></p><p>Reload for the latest saved Notion sync.</p></div><div><h3>How the numbers work</h3><p>Hours use Notion’s <b>volume (h)</b>. Dates use Toronto time. Weekly changes compare complete Monday–Sunday weeks. Current and first weeks may be partial. Sessions under 1 min count unless filtered.</p></div><div><h3>Known gaps</h3><p id="quality"></p><p>No entry does not confirm rest. Older notes may be missing.</p></div></div><div class="data-actions"><button class="button" id="download">Export displayed sessions as CSV</button><a href="https://app.notion.com/p/3e1382a3881480a7b1c8fd71dbda2d5f" target="_blank" rel="noopener">Open Notion log ↗</a></div></section></main><dialog id="modal"><button id="close" class="close" aria-label="Close dialog">×</button><div id="modalContent"></div></dialog><script id="training-data" type="application/json">
 {
-  "importedAt": "2026-12-28T01:41:24.000Z",
-  "asOf": "2026-12-27",
+  "importedAt": "2026-12-29T01:36:38.000Z",
+  "asOf": "2026-12-28",
   "source": "https://app.notion.com/p/3e1382a3881480a7b1c8fd71dbda2d5f",
   "notesFrom": "2026-06-24",
-  "notesTo": "2026-12-27",
+  "notesTo": "2026-12-28",
   "rows": [
     {
       "url": "https://app.notion.com/3e1382a38814801dbedfd019c9c62388",
@@ -2245,66 +2245,84 @@ tbody tr:hover {background:var(--raised)}
       "km": null,
       "note": "",
       "notesChecked": true
+    },
+    {
+      "url": "https://app.notion.com/444382a3881480418a51ef47f20e8dd6",
+      "Name": "2x20 erg",
+      "Type": "Erg",
+      "hours": 0.666,
+      "date": "2026-12-28",
+      "HR": 152,
+      "km": null,
+      "note": "Back a little achy. 2:07.9 on first, 2:10.9 on second",
+      "notesChecked": true
+    },
+    {
+      "url": "https://app.notion.com/444382a38814808697f1f6e40072c0fb",
+      "Name": "20 bike",
+      "Type": "Bike",
+      "hours": 0.34,
+      "date": "2026-12-28",
+      "HR": 132,
+      "km": null,
+      "note": "At 170 watts or 2:07.3",
+      "notesChecked": true
     }
   ],
   "review": {
-    "from": "2026-12-14",
-    "to": "2026-12-27",
+    "from": "2026-12-15",
+    "to": "2026-12-28",
     "title": "14-day training log",
     "badge": "Hold",
-    "lead": "12.63 h across 12 sessions on 9 days; +0.6% vs prior 14 days.",
+    "lead": "13.64 h across 14 sessions on 10 days; +14.3% vs prior 14 days.",
     "cards": [
       {
         "label": "Latest 7 days",
-        "title": "7.03 h vs 5.60 h",
-        "text": "+25.5%; 7 sessions vs 5.",
+        "title": "6.84 h vs 6.80 h",
+        "text": "+0.5%; 8 vs 6 sessions.",
         "url": ""
       },
       {
         "label": "Sport hours · 14 days",
-        "title": "Bike 4.80 h · Lift 3.90 h · Erg 2.68 h · Run 1.25 h",
-        "text": "Notes on 8/12 sessions vs 10/12 in the prior window.",
+        "title": "Bike 5.14 h · Lift 3.90 h · Erg 3.35 h · Run 1.25 h",
+        "text": "Notes on 10/14 sessions vs 10/10 previously.",
         "url": ""
       },
       {
         "label": "Latest training day",
-        "title": "Dec 27 · Bike 1.20 h · Lift 0.50 h",
-        "text": "176w or 2:06",
-        "url": "https://app.notion.com/443382a388148009a48adf7a5c251643"
+        "title": "Dec 28 · Erg 0.67 h · Bike 0.34 h",
+        "text": "Back a little achy. 2:07.9 on first, 2:10.9 on second · At 170 watts or 2:07.3",
+        "url": "https://app.notion.com/444382a3881480418a51ef47f20e8dd6"
       }
     ]
   },
   "advice": {
     "direction": "hold",
-    "headline": "Hold load; keep the next session easy.",
-    "summary": "Dec 27 added a bike and lift after an erg on Dec 26 that felt harder than intended and a lift that noted back discomfort. The log does not say how the back felt after the latest sessions.",
-    "nextSession": "If the warm-up feels normal, choose an easy session at a familiar effort. Ease off if discomfort returns.",
-    "increaseWhen": "Add a little easy duration after several sessions feel normal during training and the following day.",
-    "easeWhen": "Shorten or stop if discomfort returns, changes technique, or easy work feels unusually hard.",
+    "headline": "Hold load; choose an easy next session.",
+    "summary": "The Dec 28 erg note mentions an achy back. The bike note records power without saying how the back felt afterward.",
+    "nextSession": "If the warm-up feels normal, keep the next session short and easy at a familiar effort. Skip work that brings the ache back.",
+    "increaseWhen": "Add a little easy duration after several sessions feel normal both during training and the morning after.",
+    "easeWhen": "Cut the session short or rest if the ache returns, technique changes, or easy effort feels unusually hard.",
     "reasons": [
-      "Last 7 days: 7.03 h vs 5.60 h (+25.5%).",
-      "Last 14 days: 12.63 h (+0.6% vs prior 14 days).",
-      "The Dec 26 erg note reported higher effort than intended, and the trap bar note mentioned discomfort at the bottom of reps."
+      "Latest 7 days: 6.84 h vs 6.80 h (+0.5%).",
+      "Latest 14 days: 13.64 h (+14.3% vs prior 14 days).",
+      "Dec 28: 0.67 h of erg with an achy back noted, plus 0.34 h of bike."
     ],
     "evidence": [
       {
-        "label": "Dec 26 erg",
-        "url": "https://app.notion.com/442382a3881480e88e46dedbf6d047f8"
+        "label": "Dec 28 Erg",
+        "url": "https://app.notion.com/444382a3881480418a51ef47f20e8dd6"
       },
       {
-        "label": "Dec 26 lift",
-        "url": "https://app.notion.com/442382a3881480f59b07dd3b6cb896c2"
-      },
-      {
-        "label": "Dec 27 bike",
-        "url": "https://app.notion.com/443382a388148009a48adf7a5c251643"
+        "label": "Dec 28 Bike",
+        "url": "https://app.notion.com/444382a38814808697f1f6e40072c0fb"
       }
     ],
-    "reassess": "Check how the warm-up feels and how you feel the following morning.",
-    "basedThrough": "2026-12-27",
-    "generatedAt": "2026-12-28T01:41:24.000Z",
-    "confidence": "Notes on 8/12 recent sessions; HR on 6/12. Hours alone do not measure intensity or recovery.",
-    "caution": "No entry does not confirm a rest day."
+    "reassess": "Check comfort in the warm-up and the next morning.",
+    "basedThrough": "2026-12-28",
+    "generatedAt": "2026-12-29T01:36:38.000Z",
+    "confidence": "Notes on 10/14 recent sessions; HR on 8/14. Logged hours do not measure intensity or recovery.",
+    "caution": "No log entry does not confirm rest."
   }
 }
 </script>
